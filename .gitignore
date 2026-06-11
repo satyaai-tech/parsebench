@@ -214,7 +214,8 @@ scripts/convert_sidecar_to_jsonl.py
 
 # Internal research documentation
 internal_docs/
-data/
+data/chart
+data/text
 !src/parse_bench/data/
 CLAUDE.md
 .DS_Store
